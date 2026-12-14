@@ -1,0 +1,22 @@
+DIPONGKOR ROY — GITHUB PROFILE README PACKAGE
+
+CONTENTS
+- README.md
+- assets/banner.svg
+- assets/footer.svg
+
+INSTALL
+1. Open https://github.com/new
+2. Create a PUBLIC repository named exactly: dipongkorray553-crypto
+   (It must match the GitHub username exactly.)
+3. Add README.md at the repository root.
+4. Upload the entire assets folder so the paths are:
+   assets/banner.svg
+   assets/footer.svg
+5. Commit the changes. Your profile page will display this README.
+
+IMPORTANT
+- This package does not change your GitHub account automatically.
+- Confirm the username is exactly dipongkorray553-crypto before creating the profile repository.
+- Edit any social links or skills that do not reflect your actual work.
+- GitHub stats cards and streak cards are served by third-party services and may occasionally be unavailable.
