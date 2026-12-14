@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Dipongkor Roy | Developer" width="100%"/>
+<img src="banner.svg" alt="Dipongkor Roy | Developer" width="100%"/>
 
 ### Building useful apps, thoughtful web experiences, and AI-powered tools.
 
@@ -61,6 +61,6 @@ If you're building something interesting, feel free to connect.
 [![Instagram](https://img.shields.io/badge/Instagram-Follow-0b1224?style=for-the-badge&logo=instagram&logoColor=E4405F)](https://instagram.com/dipongkor135)
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-0b1224?style=for-the-badge&logo=github&logoColor=white)](https://github.com/dipongkorray553-crypto)
 
-<img src="assets/footer.svg" width="100%" alt="Thanks for visiting"/>
+<img src="footer.svg" width="100%" alt="Thanks for visiting"/>
 
 </div>
